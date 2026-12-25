@@ -15,9 +15,9 @@ I design relational databases and build pipelines that keep data correct, tested
 
 ### Tools
 
-**Languages:** SQL, Python, TypeScript
-**Data:** PostgreSQL, SQL Server, BigQuery, Talend, pandas
-**Delivery:** Git, GitHub Actions, Supabase, Cloudflare Workers
+- **Languages:** SQL, Python, TypeScript
+- **Data:** PostgreSQL, SQL Server, BigQuery, Talend, pandas
+- **Delivery:** Git, GitHub Actions, Supabase, Cloudflare Workers
 
 ### Contact
 
